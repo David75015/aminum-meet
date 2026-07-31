@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/style.css">
+    <title>aminum-meet</title>
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="left-header">
+            <button class="menu-burger" aria-label="Menu">
+                <span class="menu-burger-span"></span>
+                <span class="menu-burger-span"></span>
+                <span class="menu-burger-span"></span>
+            </button>
+
+            <div class="brand">
+                <img src="img/amminum-logo.png" alt="Aminum logo">
+                <div class="brand-text">
+                    <h2>aminum</h2>
+                    <span>Meet</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-header">
+            <span class="time" id="time">--:--:--</span>
+            <span class="separator">•</span>
+            <span class="date" id="date">--</span>
+            <button class="icon-btn" aria-label="Aide" title="Aide">
+                <img src="img/565524.png" alt="Aide" aria-hidden="true">
+            </button>
+            <button class="icon-btn" aria-label="Signaler un problème" title="Signaler un problème">
+                <img src="img/problem.png" alt="Signaler un problème" aria-hidden="true">
+            </button>
+            <button class="icon-btn" aria-label="Paramètres" title="Paramètres">
+                <img src="img/settings.png" alt="Paramètres" aria-hidden="true">
+            </button>
+            <button class="avatar" aria-label="Compte Aminum">N</button>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <section>
+            <h1>Appels vidéo et</h1>
+            <h1>visioconférences pour tous</h1>
+            <p>Communiquez, collaborez et célébrez les bons moments où</p>
+            <p>que vous soyez avec Aminum Meet.</p>
+
+            <div class="hero-actions">
+                <button class="primary-btn">Nouvelle réunion</button>
+                <input type="text" class="code-input" id="codeInput" placeholder="Saisir un code ou un lien">
+            </div>
+            <button class="ghost-btn" id="joinBtn" disabled>
+                <span class="arrow-icon">→</span>
+                <span>Participer</span>
+            </button>
+
+            <hr class="hero-divider">
+
+            <div class="slider">
+                <button class="slider-arrow" id="prevSlide" aria-label="Image précédente">‹</button>
+                <div class="slider-track" id="sliderTrack">
+                    <div class="slide">
+                        <div class="slide-img"></div>
+                        <p class="slide-text">Réunion en toute simplicité</p>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-img"></div>
+                        <p class="slide-text">Visioconférence sécurisée</p>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-img"></div>
+                        <p class="slide-text">Partage d'écran instantané</p>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-img"></div>
+                        <p class="slide-text">Appels vidéo en haute qualité</p>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-img"></div>
+                        <p class="slide-text">Collaboration en temps réel</p>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-img"></div>
+                        <p class="slide-text">Sous-titres automatiques</p>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-img"></div>
+                        <p class="slide-text">Arrière-plans personnalisés</p>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-img"></div>
+                        <p class="slide-text">Rejoignez depuis n'importe où</p>
+                    </div>
+                </div>
+                <button class="slider-arrow" id="nextSlide" aria-label="Image suivante">›</button>
+            </div>
+
+            <div class="slider-dots" id="sliderDots"></div>
+        </section>
+    </main>
+
+    <script src="src/script.js"></script>
+</body>
+
+</html>
