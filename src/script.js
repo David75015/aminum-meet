@@ -67,7 +67,7 @@ function nextSlide() {
 }
 
 function startAutoPlay() {
-    autoPlayInterval = setInterval(nextSlide, 3000);
+    autoPlayInterval = setInterval(nextSlide, 30000);
 }
 
 function stopAutoPlay() {
