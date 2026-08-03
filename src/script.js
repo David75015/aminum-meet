@@ -15,6 +15,14 @@ function updateDateTime() {
 updateDateTime();
 setInterval(updateDateTime, 1000);
 
+const burger = document.querySelector('.menu-burger');
+const sidebar = document.getElementById('sidebar');
+
+burger.addEventListener('click', () => {
+    const isOpen = sidebar.classList.toggle('open');
+    document.body.classList.toggle('nav-open', isOpen);
+});
+
 const codeInput = document.getElementById('codeInput');
 const joinBtn = document.getElementById('joinBtn');
 
