@@ -17,10 +17,32 @@ setInterval(updateDateTime, 1000);
 
 const burger = document.querySelector('.menu-burger');
 const sidebar = document.getElementById('sidebar');
+const backdrop = document.getElementById('backdrop');
+
+function closeMenu() {
+    sidebar.classList.remove('open');
+    document.body.classList.remove('nav-open');
+    backdrop.classList.remove('show');
+}
 
 burger.addEventListener('click', () => {
     const isOpen = sidebar.classList.toggle('open');
     document.body.classList.toggle('nav-open', isOpen);
+    backdrop.classList.toggle('show', isOpen);
+});
+
+backdrop.addEventListener('click', closeMenu);
+
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeMenu();
+});
+
+document.querySelectorAll('.nav-item').forEach((item) => {
+    item.addEventListener('click', () => {
+        document.querySelectorAll('.nav-item').forEach((i) => i.classList.remove('active'));
+        item.classList.add('active');
+        closeMenu();
+    });
 });
 
 const codeInput = document.getElementById('codeInput');
